@@ -8,9 +8,9 @@
 | Направление | Инструменты и методы |
 | :--- | :--- |
 | **BI и визуализация** | Yandex DataLens, Power BI *(изучаю)*, MS Excel (сводные таблицы, сложные формулы, Power Query / DAX *(изучаю)*, Redash |
-| **Программирование и БД** | Python (`pandas`, `numpy`, `scipy`, `statsmodels`, `matplotlib`, `seaborn`), SQL |
+| **Программирование и БД** | Python (`pandas`, `numpy`, `scipy`, `statsmodels`, `matplotlib`, `seaborn`), SQL (функции, фильтрация данных, агрегация и группировка, подзапросы, оконные функции) |
 | **Аналитика и статистика** | A/B-тестирование, когортный анализ, продуктовые и коммерческие метрики (ARPU, ARPPU, LTV, Retention, CR), факторный и ABC/XYZ-анализ, математическая статистика |
-| **Среда разработки** | Git, GitHub, Jupyter Notebook |
+| **Среда разработки** |GitHub, Jupyter Notebook |
 
 ### 📂 Проекты в портфолио
 
