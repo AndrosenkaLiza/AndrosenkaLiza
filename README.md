@@ -1,16 +1,28 @@
-## Hi there 👋
+Привет! Я — Елизавета, Data & BI Analyst 👋
 
-<!--
-**AndrosenkaLiza/AndrosenkaLiza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Аналитик данных с бэкграундом в HR-аналитике, управлении метриками и регулярной отчётности. Умею находить причины отклонений, проверять гипотезы и визуализировать данные для принятия решений.  
+🔎 **Открыта к предложениям на позицию Junior Data Analyst / BI-аналитика** (рассматриваю задачи в продуктовой, коммерческой, операционной и HR-аналитике). Ниже — мои первые проекты в аналитике, в которых я применяю свои знания.
 
-Here are some ideas to get you started:
+### 🛠 Стек инструментов и навыков
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Направление | Инструменты и методы |
+| :--- | :--- |
+| **BI и визуализация** | Yandex DataLens, Power BI *(изучаю)*, MS Excel (сводные таблицы, сложные формулы, Power Query / DAX *(изучаю)*, Redash |
+| **Программирование и БД** | Python (`pandas`, `numpy`, `scipy`, `statsmodels`, `matplotlib`, `seaborn`), SQL |
+| **Аналитика и статистика** | A/B-тестирование, когортный анализ, продуктовые и коммерческие метрики (ARPU, ARPPU, LTV, Retention, CR), факторный и ABC/XYZ-анализ, математическая статистика |
+| **Среда разработки** | Git, GitHub, Jupyter Notebook |
+
+### 📂 Проекты в портфолио
+
+| № | Проект | Задача и ключевые методы | Стек | Ссылки |
+| :-: | :--- | :--- | :--- | :--- |
+| **1** | **Анализ финансовых показателей и эффективности ассортимента** | Проектирование дашборда по канве (Dashboard Canvas), контроль плана роста выручки (+5%), ABC/XYZ-анализ ассортимента и оценка влияния цены на % выкупа | `Yandex DataLens` | [Репозиторий](https://github.com/AndrosenkaLiza/datalens-commercial-dashboard) • [Дашборд](https://datalens.yandex/1irr6w69zffql?_share_link=public) |
+| **2** | **Анализ результатов A/B-теста: изменение цены подписки и новые платёжные системы в дейтинговом приложении** |Статистический и продуктовый анализ результатов A/B-теста, оценка эффективности изменения цены продления подписки в новых платёжных системах; сегментация, критерий Краскела — Уоллиса, бутстрэп | `Python`, `Pandas`, `SciPy`, `Statsmodels` | [Репозиторий](https://github.com/AndrosenkaLiza/dating_app_A-B-testing) |
+| **3** | **Анализ работы маркетплейса бразильских товаров - поиск путей масштабирования продаж** | Поиск причин низких повторных заказов и оценка Product-Market Fit; расчёт Retention, когортный анализ, GMV, MAU, CR1, приоритизация гипотез по ICE | `Python`, `Pandas`, `Cohort Analysis`, `ICE`,`matplotlib`, `seaborn` | [Репозиторий](https://github.com/AndrosenkaLiza/Marketplace-Operations-Analytics) |
+
+
+
+📫 Контакты для связи  
+• Telegram: @andlizaaaa  
+• Email: [lenka10.0780@gmail.com](mailto:lenka10.0780@gmail.com)  
+• Резюме:[Аналитик данных](https://rabota.by/resume/87b34c96ff10d9ab800039ed1f636854725a36)
